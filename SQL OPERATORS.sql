@@ -5,5 +5,5 @@
 <=
 >=
 LIKE
-BETWEEN
+BETWEEN 
 IN
