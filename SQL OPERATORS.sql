@@ -1,0 +1,9 @@
+=
+<> or !=
+<
+>
+<=
+>=
+LIKE
+BETWEEN
+IN
