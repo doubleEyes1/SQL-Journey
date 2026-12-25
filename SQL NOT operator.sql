@@ -11,9 +11,9 @@ There are two wildcards often used in conjunction with the NOT LIKE operator:
 A percent sign % - represents zero, one, or multiple characters
 A underscore sign _ - represents a single character
   
-2. NOT BETWEEN
+2. NOT BETWEEN: to select rows where a value falls outside a specified inclusive range. It can be used with numeric, text / date values.
 3. NOT IN
 4. NOT GREATER THAN
 5. NOT LESS THAN
 IS NOT NULL
-NOT EXISTS 
+NOT EXISTS
