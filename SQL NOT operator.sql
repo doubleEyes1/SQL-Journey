@@ -5,7 +5,11 @@ Syntax:
 SELECT column1, column2... FROM table_name WHERE NOT condition;
 
 Itis also used in combination with other operators to exclude data, such as:
+  
 1. NOT LIKE:  to exclude rows that match a specified character pattern.
+There are two wildcards often used in conjunction with the NOT LIKE operator:
+A percent sign % - represents zero, one, or multiple characters
+A underscore sign _ - represents a single character
   
 2. NOT BETWEEN
 3. NOT IN
