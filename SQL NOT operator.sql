@@ -7,9 +7,9 @@ SELECT column1, column2... FROM table_name WHERE NOT condition;
 Itis also used in combination with other operators to exclude data, such as:
 1. NOT LIKE:  to exclude rows that match a specified character pattern.
   
-NOT BETWEEN
-NOT IN
-NOT GREATER THAN
-NOT LESS THAN
+2. NOT BETWEEN
+3. NOT IN
+4. NOT GREATER THAN
+5. NOT LESS THAN
 IS NOT NULL
 NOT EXISTS 
