@@ -12,7 +12,7 @@ A percent sign % - represents zero, one, or multiple characters
 A underscore sign _ - represents a single character
   
 2. NOT BETWEEN: to select rows where a value falls outside a specified inclusive range. It can be used with numeric, text / date values.
-3. NOT IN
+3. NOT IN: to exclude rows that match any value in a specified list or a subquery result set.
 4. NOT GREATER THAN
 5. NOT LESS THAN
 IS NOT NULL
