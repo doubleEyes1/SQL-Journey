@@ -3,3 +3,9 @@ The WHERE clause specifies which record(s) should be deleted. If you omit the WH
 
 Syntax:
 DELETE FROM table_name WHERE condition;
+
+Deleting all records:
+Syntax:
+DELETE FROM table_name;
+
+
