@@ -8,4 +8,7 @@ Deleting all records:
 Syntax:
 DELETE FROM table_name;
 
+Deleting the table entirely;
+Syntax:
+DROP TABLE table_name;
 
